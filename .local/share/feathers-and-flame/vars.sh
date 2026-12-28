@@ -1,0 +1,23 @@
+#!/bin/bash
+
+export FEATHER_PATH="$HOME/.local/share/feathers-and-flame"
+export FEATHER_BACKUPS="$FEATHER_PATH/backups"
+export FEATHERS="$FEATHER_PATH/script"
+export FEATHERCMD="$FEATHERS/cmd"
+export FEATHERP="$FEATHERS/package-lists"
+export FEATHERH="$FEATHERS/helpers"
+export FEATHERT="$FEATHERH/tempfiles"
+export FEATHERA="$FEATHER_PATH/applications"
+export FEATHERC="$FEATHER_PATH/config"
+export FEATHERCR="$FEATHER_PATH/config-ref"
+export FEATHERCRD="$FEATHERCR/deployed"
+export FEATHERW="$FEATHER_PATH/wallpaper"
+export FEATHERWP="$FEATHER_PATH/wallpaper-presets"
+export FEATHERPS="$FEATHERS/pkg-setups"
+export FEATHERTL="$FEATHER_PATH/templates"
+export FEATHERX="$FEATHER_PATH/textual"
+export FEATHERSTATE="$FEATHERH/state"
+export FEATHERM="$FEATHERS/migrations"
+
+export NIRI_CONFIG="$HOME/.config/niri"
+export NIRI_CONFIG_CFG="$NIRI_CONFIG/cfg"

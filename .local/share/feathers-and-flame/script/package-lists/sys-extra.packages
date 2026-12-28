@@ -1,0 +1,23 @@
+# Extra system packages. 'Basic functionality' that is more obviously user-facing.
+
+# Passwords
+keepassxc
+
+# Flashing
+etcher-bin
+
+# Virtual machines
+virt-manager
+
+# Database viewer
+sqlitebrowser
+
+# Versatile and cool gpu monitor
+nvtop
+nethogs
+
+# Slick backups
+deja-dup
+
+# Disk usage analyzer
+baobab
