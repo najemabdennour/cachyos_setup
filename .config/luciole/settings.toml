@@ -1,0 +1,17 @@
+schema_version = 1
+
+[browser]
+background_opacity = 0.6
+corner_radius_scale = 2.0
+grid_icon_size = 96
+restore_last_window = true
+show_hidden = true
+show_preview = true
+view_mode = "grid"
+
+    [browser.keybinds]
+    back = [ "Alt+Left", "Ctrl+Left" ]
+    forward = [ "Alt+Right", "Ctrl+Right" ]
+    home_folder = [ "Alt+Home", "Ctrl+Down" ]
+    terminal = [ "F4", "Ctrl+exclam" ]
+    up = [ "Alt+Up", "Ctrl+Up" ]

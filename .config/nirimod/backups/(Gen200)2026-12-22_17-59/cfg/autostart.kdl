@@ -1,0 +1,9 @@
+// This is where you can put custom auto-start commands, for example:
+// spawn-sh-at-startup "notify-send 'System started!'"
+
+// ────────────── Startup Applications ──────────────
+// https://github.com/YaLTeR/niri/wiki/Configuration:-Miscellaneous#spawn-sh-at-startup
+
+spawn-sh-at-startup "noctalia msg bluetooth-disable" 
+spawn-sh-at-startup "noctalia msg power-set balanced" 
+spawn-sh-at-startup "noctalia msg mic-mute" 

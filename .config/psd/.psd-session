@@ -1,0 +1,21 @@
+# psd session 743dfb41-2143-47f4-b1b9-7594e7b7b305
+chromium	/home/najem/.config/chromium	/run/user/1000/psd/najem-chromium	/run/user/1000/psd/najem-chromium-rw	/run/user/1000/psd/.najem-chromium	
+chromium-dev	/home/najem/.config/chromium-dev	/run/user/1000/psd/najem-chromium-dev	/run/user/1000/psd/najem-chromium-dev-rw	/run/user/1000/psd/.najem-chromium-dev	
+conkeror.mozdev.org	/home/najem/.conkeror.mozdev.org	/run/user/1000/psd/najem-conkeror.mozdev.org	/run/user/1000/psd/najem-conkeror.mozdev.org-rw	/run/user/1000/psd/.najem-conkeror.mozdev.org	
+epiphany	/home/najem/.local/share/epiphany	/run/user/1000/psd/najem-epiphany	/run/user/1000/psd/najem-epiphany-rw	/run/user/1000/psd/.najem-epiphany	
+google-chrome	/home/najem/.config/google-chrome	/run/user/1000/psd/najem-google-chrome	/run/user/1000/psd/najem-google-chrome-rw	/run/user/1000/psd/.najem-google-chrome	
+google-chrome-beta	/home/najem/.config/google-chrome-beta	/run/user/1000/psd/najem-google-chrome-beta	/run/user/1000/psd/najem-google-chrome-beta-rw	/run/user/1000/psd/.najem-google-chrome-beta	
+google-chrome-unstable	/home/najem/.config/google-chrome-unstable	/run/user/1000/psd/najem-google-chrome-unstable	/run/user/1000/psd/najem-google-chrome-unstable-rw	/run/user/1000/psd/.najem-google-chrome-unstable	
+inox	/home/najem/.config/inox	/run/user/1000/psd/najem-inox	/run/user/1000/psd/najem-inox-rw	/run/user/1000/psd/.najem-inox	
+luakit	/home/najem/.local/share/luakit	/run/user/1000/psd/najem-luakit	/run/user/1000/psd/najem-luakit-rw	/run/user/1000/psd/.najem-luakit	
+midori	/home/najem/.config/midori	/run/user/1000/psd/najem-midori	/run/user/1000/psd/najem-midori-rw	/run/user/1000/psd/.najem-midori	
+opera	/home/najem/.opera	/run/user/1000/psd/najem-opera	/run/user/1000/psd/najem-opera-rw	/run/user/1000/psd/.najem-opera	
+opera-beta	/home/najem/.config/opera-beta	/run/user/1000/psd/najem-opera-beta	/run/user/1000/psd/najem-opera-beta-rw	/run/user/1000/psd/.najem-opera-beta	
+opera-developer	/home/najem/.config/opera-developer	/run/user/1000/psd/najem-opera-developer	/run/user/1000/psd/najem-opera-developer-rw	/run/user/1000/psd/.najem-opera-developer	
+opera-legacy	/home/najem/.opera-legacy	/run/user/1000/psd/najem-opera-legacy	/run/user/1000/psd/najem-opera-legacy-rw	/run/user/1000/psd/.najem-opera-legacy	
+opera-next	/home/najem/.opera-next	/run/user/1000/psd/najem-opera-next	/run/user/1000/psd/najem-opera-next-rw	/run/user/1000/psd/.najem-opera-next	
+otter-browser	/home/najem/.config/otter	/run/user/1000/psd/najem-otter-browser	/run/user/1000/psd/najem-otter-browser-rw	/run/user/1000/psd/.najem-otter-browser	
+qutebrowser	/home/najem/.local/share/qutebrowser	/run/user/1000/psd/najem-qutebrowser	/run/user/1000/psd/najem-qutebrowser-rw	/run/user/1000/psd/.najem-qutebrowser	
+surf	/home/najem/.surf	/run/user/1000/psd/najem-surf	/run/user/1000/psd/najem-surf-rw	/run/user/1000/psd/.najem-surf	
+vivaldi	/home/najem/.config/vivaldi	/run/user/1000/psd/najem-vivaldi	/run/user/1000/psd/najem-vivaldi-rw	/run/user/1000/psd/.najem-vivaldi	
+vivaldi-snapshot	/home/najem/.config/vivaldi-snapshot	/run/user/1000/psd/najem-vivaldi-snapshot	/run/user/1000/psd/najem-vivaldi-snapshot-rw	/run/user/1000/psd/.najem-vivaldi-snapshot	
