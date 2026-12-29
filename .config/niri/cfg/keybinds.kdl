@@ -483,7 +483,7 @@ binds {
 	XF86AudioMicMute allow-when-locked=true { spawn-sh "noctalia msg mic-mute"; }
 	XF86AudioNext allow-when-locked=true { spawn-sh "noctalia msg media next"; }
 	XF86AudioPrev allow-when-locked=true { spawn-sh "noctalia msg media previous"; }
-	XF86AudioPlay allow-when-locked=true { spawn-sh "noctalia msg media play"; }
+	XF86AudioPlay allow-when-locked=true { spawn-sh "noctalia msg media toggle"; }
 	XF86AudioStop allow-when-locked=true { spawn-sh "noctalia msg media pause"; }
 
 	// ─── Brightness Controls ───
