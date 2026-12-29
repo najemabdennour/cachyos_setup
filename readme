@@ -1,0 +1,6 @@
+
+Software installation
+
+
+`sudo pacman -S paru nirimod brave-origin seahorse cliamp luciole code uv onlyoffice hermes-agent hermes-agent-desktop htop t3code-bin`
+
