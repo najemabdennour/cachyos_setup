@@ -4,4 +4,8 @@
 local opt = vim.opt
 opt.expandtab = false -- Stupid spaces
 
+opt.swapfile = false
+opt.undofile = true
+
+
 vim.filetype.add({ extension = { scajl = "scajl" } })
