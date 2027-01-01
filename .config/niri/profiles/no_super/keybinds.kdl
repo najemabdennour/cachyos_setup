@@ -616,7 +616,7 @@ binds {
 	Mod+TAB hotkey-overlay-title="Switch to Previous Workspace"                                                                 { focus-workspace-previous; }
 
 	// ─── Screenshots ───
-	Shift_L repeat=false hotkey-overlay-title="Take a Screenshot\t\t\t\t\t\t( <span background=\"#303030\"><tt>+Ctrl</tt></span>: Screen,  <span background=\"#303030\"><tt>+Alt</tt></span>: Window )" { screenshot; }
+//	Shift_L repeat=false hotkey-overlay-title="Take a Screenshot\t\t\t\t\t\t( <span background=\"#303030\"><tt>+Ctrl</tt></span>: Screen,  <span background=\"#303030\"><tt>+Alt</tt></span>: Window )" { screenshot; }
 	Mod+Ctrl+Y repeat=false { spawn-sh "alacritty -e bash ~/.local/share/feathers-and-flame/script/cmd/share.sh folder"; }
 	Mod+Alt+Y repeat=false { spawn-sh "alacritty -e bash ~/.local/share/feathers-and-flame/script/cmd/share.sh clipboard"; }
     Ctrl+Alt+Escape { spawn-sh "niri msg --json pick-window | jq -r '.pid' | xargs -I {} kill -9 {}"; }
